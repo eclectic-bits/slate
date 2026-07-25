@@ -1,0 +1,7 @@
+# Project settings
+
+Individual projects (packages under `packages/`) are written in Node.js, using TypeScript. Plain JavaScript should only be used when TypeScript is not viable.
+
+Each project's `package.json` must declare an `engines.node` field matching the Node version pinned via `volta.node` in the root `package.json` (currently `26.5.0`).
+
+Each project has a top-level `src/` folder for source code and a top-level `tests/` folder for tests.

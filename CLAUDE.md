@@ -1,0 +1,11 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Workspace structure
+
+See [docs/conventions-workspace.md](docs/conventions-workspace.md) for workspace layout and package naming conventions.
+
+## Project settings
+
+See [docs/conventions-project.md](docs/conventions-project.md) for conventions individual projects (packages) follow.
