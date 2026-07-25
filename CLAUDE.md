@@ -21,3 +21,7 @@ See [docs/conventions-typescript.md](docs/conventions-typescript.md) for TypeScr
 ## Commits
 
 See [docs/conventions-commits.md](docs/conventions-commits.md) for commit message conventions.
+
+## Documentation
+
+See [docs/conventions-documentation.md](docs/conventions-documentation.md) for documentation conventions.

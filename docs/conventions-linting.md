@@ -2,8 +2,11 @@
 
 Each project uses [Biome](https://biomejs.dev) for linting (and formatting).
 
-- Config file: `biome.jsonc` (JSONC, not plain JSON).
-- Default to Biome's recommended rule set; only deviate with a documented reason.
+## Config files
+
+Each project has a `biome.jsonc` config file (JSONC, not plain JSON), defaulting to Biome's recommended rule set; only deviate with a documented reason.
+
+## Scripts
 
 Each project's `package.json` declares these scripts:
 
