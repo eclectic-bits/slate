@@ -1,5 +1,7 @@
 # Project settings
 
+Conventions individual projects (packages under `packages/`) follow.
+
 ## Language
 
 Individual projects (packages under `packages/`) are written in Node.js, using TypeScript. Plain JavaScript should only be used when TypeScript is not viable.

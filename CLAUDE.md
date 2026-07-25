@@ -37,3 +37,7 @@ See [docs/conventions-logging.md](docs/conventions-logging.md) for logging conve
 ## Configuration & environment
 
 See [docs/conventions-config.md](docs/conventions-config.md) for configuration and environment variable conventions.
+
+## Runtime
+
+See [docs/conventions-runtime.md](docs/conventions-runtime.md) for process-lifecycle and containerization-related conventions.

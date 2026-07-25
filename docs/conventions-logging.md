@@ -19,7 +19,7 @@ All output goes through the structured logger — `console.log`/`console.warn`/e
 
 ## No secrets or PII
 
-Never log secrets, credentials, tokens, or personal data (e.g. device locations, camera feeds). Enforced where possible via Biome lint rules alongside the `console.*` ban.
+Never log secrets, credentials, tokens, or personal data (e.g. device locations, camera feeds). Biome can't detect this automatically (it has no notion of which values are sensitive) — this is enforced through code review, not linting.
 
 ## Output format
 

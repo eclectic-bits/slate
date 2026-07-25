@@ -21,3 +21,7 @@ Environment variable names are prefixed per project/service (e.g. `MONITOR_PORT`
 ## Secrets
 
 Real secrets are never committed. They're supplied via local `.env` files in development and injected at deploy time in other environments.
+
+## Backing services
+
+Databases, message brokers, and other backing services are referenced purely through config (e.g. a connection URL) — never hardcoded — so one can be swapped for another (or pointed at a different environment) without a code change.
