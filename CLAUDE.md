@@ -29,3 +29,11 @@ See [docs/conventions-documentation.md](docs/conventions-documentation.md) for d
 ## Testing
 
 See [docs/conventions-testing.md](docs/conventions-testing.md) for testing conventions.
+
+## Logging
+
+See [docs/conventions-logging.md](docs/conventions-logging.md) for logging conventions.
+
+## Configuration & environment
+
+See [docs/conventions-config.md](docs/conventions-config.md) for configuration and environment variable conventions.
