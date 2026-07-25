@@ -45,3 +45,7 @@ See [docs/conventions-runtime.md](docs/conventions-runtime.md) for process-lifec
 ## Dependencies
 
 See [docs/conventions-dependencies.md](docs/conventions-dependencies.md) for dependency declaration conventions.
+
+## Scripts
+
+See [docs/conventions-scripts.md](docs/conventions-scripts.md) for `package.json` script ordering conventions.

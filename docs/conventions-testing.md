@@ -6,6 +6,8 @@ Each project uses [Jest](https://jestjs.io) with [`@swc/jest`](https://github.co
 
 Each project has a `jest.config.json` config file.
 
+Since projects default to ESM (see [conventions-typescript.md](conventions-typescript.md)), relative imports use explicit `.js` extensions even though the source is `.ts`. Jest's resolver doesn't understand this rewrite on its own, so `jest.config.json` maps it back with `moduleNameMapper`: `{ "^(\\.{1,2}/.*)\\.js$": "$1" }`.
+
 ## Scripts
 
 Each project's `package.json` declares these scripts:

@@ -4,12 +4,14 @@ Every project uses TypeScript by default (see [conventions-project.md](conventio
 
 Projects extend the [`@tsconfig/node<N>`](https://github.com/tsconfig/bases) base package matching the project's pinned Node major version, to standardize compiler options across the monorepo.
 
+Projects default to ESM, not CommonJS — `package.json` sets `"type": "module"`.
+
 ## Config files
 
 Each project has two tsconfig files:
 
 - `tsconfig.json` — used for local dev and typechecking. Includes both `src/` and `tests/`.
-- `tsconfig.build.json` — used for compiling TypeScript to JavaScript for deployment. Extends `tsconfig.json` but excludes `tests/`, so test files are never emitted to the build output.
+- `tsconfig.build.json` — used for compiling TypeScript to JavaScript for deployment. Extends `tsconfig.json` but excludes `tests/`, so test files are never emitted to the build output. Always sets `outDir` to `dist`.
 
 ## Scripts
 
