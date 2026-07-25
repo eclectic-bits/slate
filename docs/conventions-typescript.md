@@ -19,3 +19,7 @@ Each project's `package.json` declares these scripts:
 - `typecheck:watch` — same as `typecheck`, run in watch mode.
 - `build` — `tsc -p tsconfig.build.json`
 - `build:watch` — same as `build`, run in watch mode.
+
+## Style
+
+Prefer classes over standalone functions where possible.
