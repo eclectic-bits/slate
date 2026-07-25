@@ -1,0 +1,24 @@
+{
+  "name": "slate",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eclectic-bits/slate.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/eclectic-bits/slate/issues"
+  },
+  "homepage": "https://github.com/eclectic-bits/slate#readme",
+  "volta": {
+    "node": "26.5.0"
+  }
+}
