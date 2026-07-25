@@ -9,3 +9,11 @@ See [docs/conventions-workspace.md](docs/conventions-workspace.md) for workspace
 ## Project settings
 
 See [docs/conventions-project.md](docs/conventions-project.md) for conventions individual projects (packages) follow.
+
+## Linting
+
+See [docs/conventions-linting.md](docs/conventions-linting.md) for linting conventions.
+
+## TypeScript
+
+See [docs/conventions-typescript.md](docs/conventions-typescript.md) for TypeScript conventions.
