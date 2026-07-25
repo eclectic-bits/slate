@@ -41,3 +41,7 @@ See [docs/conventions-config.md](docs/conventions-config.md) for configuration a
 ## Runtime
 
 See [docs/conventions-runtime.md](docs/conventions-runtime.md) for process-lifecycle and containerization-related conventions.
+
+## Dependencies
+
+See [docs/conventions-dependencies.md](docs/conventions-dependencies.md) for dependency declaration conventions.

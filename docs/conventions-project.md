@@ -8,7 +8,7 @@ Individual projects (packages under `packages/`) are written in Node.js, using T
 
 ## Node version
 
-Each project's `package.json` must declare an `engines.node` field matching the Node version pinned via `volta.node` in the root `package.json` (currently `26.5.0`).
+Each project's `package.json` must declare an `engines.node` field matching the Node version pinned via `volta.node` in the root `package.json`.
 
 ## Folder structure
 

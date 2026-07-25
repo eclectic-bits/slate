@@ -13,6 +13,10 @@ Each project's `package.json` declares these scripts:
 - `test` — runs the test suite once, with code coverage.
 - `test:watch` — same as `test`, run in watch mode.
 
+## Test file naming
+
+`tests/` mirrors `src/`'s folder structure. Each test file is named after the source file it tests, with a `.test.ts` suffix — e.g. `src/services/userService.ts` is tested by `tests/services/userService.test.ts`.
+
 ## Coverage
 
 Target 100% code coverage, but not at the cost of awkwardly mocking things that don't need it — favor a well-tested, sensible design over hitting the number.
