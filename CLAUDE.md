@@ -17,3 +17,7 @@ See [docs/conventions-linting.md](docs/conventions-linting.md) for linting conve
 ## TypeScript
 
 See [docs/conventions-typescript.md](docs/conventions-typescript.md) for TypeScript conventions.
+
+## Commits
+
+See [docs/conventions-commits.md](docs/conventions-commits.md) for commit message conventions.
