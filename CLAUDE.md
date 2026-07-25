@@ -25,3 +25,7 @@ See [docs/conventions-commits.md](docs/conventions-commits.md) for commit messag
 ## Documentation
 
 See [docs/conventions-documentation.md](docs/conventions-documentation.md) for documentation conventions.
+
+## Testing
+
+See [docs/conventions-testing.md](docs/conventions-testing.md) for testing conventions.
