@@ -1,0 +1,36 @@
+{
+  "name": "@slate/device-shelly",
+  "version": "0.1.0",
+  "description": "Proof-of-concept client for Shelly Gen2 Plus devices: toggle relays and read power over the local RPC API.",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": "26.5.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "build:watch": "tsc -p tsconfig.build.json --watch",
+    "lint": "biome check",
+    "lint:fix": "biome check --write",
+    "lint:watch": "biome check --watch",
+    "test": "jest --coverage",
+    "test:watch": "jest --coverage --watch",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "typecheck:watch": "tsc --noEmit -p tsconfig.json --watch"
+  },
+  "dependencies": {
+    "pino": "^10.4.0",
+    "zod": "^4.6.7"
+  }
+}
