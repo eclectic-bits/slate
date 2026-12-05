@@ -1,0 +1,19 @@
+{
+  "testEnvironment": "node",
+  "roots": ["<rootDir>/tests"],
+  "transform": {
+    "^.+\\.ts$": "@swc/jest"
+  },
+  "moduleNameMapper": {
+    "^(\\.{1,2}/.*)\\.js$": "$1"
+  },
+  "collectCoverageFrom": ["src/**/*.ts", "!src/configs/**", "!src/**/index.ts"],
+  "coverageThreshold": {
+    "global": {
+      "branches": 100,
+      "functions": 100,
+      "lines": 100,
+      "statements": 100
+    }
+  }
+}
